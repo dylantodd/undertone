@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08080d">
+  <title>Undertone · Dylan Michael Todd</title>
+  <meta name="description" content="Move through five interactive soundscapes. Draw a wake in the light and listen to Water, Canopy, Storm, Embers and Earth.">
+  <link rel="icon" href="assets/img/stamp.png">
+  <link rel="stylesheet" href="assets/css/undertone.css">
+  <script defer src="assets/js/orbit.js"></script>
+  <script defer src="assets/audio/scenes.js"></script>
+  <script defer src="assets/js/light.js"></script>
+  <script defer src="assets/js/solo.js"></script>
+</head>
+<body>
+  <header class="wrap">
+    <a class="credit" href="https://dylanmichaeltodd.com/#lab"><img src="assets/img/stamp.png" alt="" width="34" height="34">Dylan Todd</a>
+    <button id="expand" type="button" hidden aria-label="Enter fullscreen" title="Enter fullscreen"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+  </header>
+  <main class="sky" id="sky" aria-label="Undertone, a sound-responsive light study">
+    <div class="scene"><canvas id="lights" aria-hidden="true"></canvas></div>
+    <div class="wrap transport">
+      <div class="now"><h1>Undertone</h1><span id="place">Water</span></div>
+      <div class="weather" role="group" aria-label="Soundscape"><button type="button" aria-label="Water" title="Water" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 8q4-5 10 0t10 0M2 13q4-5 10 0t10 0M2 18q4-5 10 0t10 0"/></svg></button><button type="button" aria-label="Canopy" title="Canopy" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 18C-1 5 13 6 20 2c1 13-3 21-16 16Zm-2 4 13-13m-6 6v-4m0 4h5"/></svg></button><button type="button" aria-label="Storm" title="Storm" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 16H6a5 5 0 0 1 0-10 7 7 0 0 1 13 2 4 4 0 0 1 0 8h-3M13 10l-4 7h5l-3 5"/></svg></button><button type="button" aria-label="Embers" title="Embers" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 2c1 6-6 7-4 12-3-1-3-4-3-4C-5 26 30 27 18 7c0 3-1 4-2 4 0-4-1-7-3-9ZM9 20l3-5 3 5"/></svg></button><button type="button" aria-label="Earth" title="Earth" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 18 8 6l4 6 3-7 8 13H1ZM6 10l3 2 1-2m4-2 2 2 1-2"/></svg></button></div>
+      <div class="options">
+        <button id="cycle" title="Keep this soundscape" type="button" aria-pressed="true" aria-label="Auto"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8a9 9 0 0 1 16-2l2 3m0-6v6h-6m6 7a9 9 0 0 1-16 2l-2-3m0 6v-6h6"/></svg><span>Auto</span></button>
+        <button id="sound" type="button" aria-pressed="false">
+          <svg viewBox="0 0 30 24" aria-hidden="true"><path d="M3 9v6M9 6v12M15 2v20M21 7v10M27 10v4"/></svg>
+          <span>Sound off</span>
+        </button>
+        <button type="button" id="pause" aria-label="Pause motion" title="Pause motion">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path class="stop" d="M8 5v14M16 5v14"/><path class="play" d="m7 4 12 8-12 8Z"/></svg>
+        </button>
+      </div>
+    </div>
+    <p id="audio-status" role="status"></p>
+  </main>
+  <noscript>Enable JavaScript to move the light and listen to the five soundscapes.</noscript>
+</body>
+</html>

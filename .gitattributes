@@ -1,0 +1,10 @@
+* text=auto
+*.js text eol=lf
+*.mjs text eol=lf
+*.css text eol=lf
+*.html text eol=lf
+*.woff binary
+*.webp binary
+*.png binary
+assets/audio/*.js linguist-generated=true
+assets/audio/scenes.js linguist-generated=false
